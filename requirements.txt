@@ -1,0 +1,9 @@
+streamlit
+pandas
+pdfplumber
+openpyxl
+python-docx
+pyproj
+ezdxf
+sys
+
