@@ -5,5 +5,5 @@ openpyxl
 python-docx
 pyproj
 ezdxf
-sys
-
+supabase
+anthropic
