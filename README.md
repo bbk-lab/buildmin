@@ -69,7 +69,7 @@ BuildMinAI follows the construction chain from the tender to the final bill. It 
 
 ## Try it online
 
-Open the live app: **https://buildmin.streamlit.app**
+Open the live app: **https://buildmind.streamlit.app/**
 
 No installation is needed. Without an account the app runs in guest mode: every tool works, but saving projects is switched off.
 
